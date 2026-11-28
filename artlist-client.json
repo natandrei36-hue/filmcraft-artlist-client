@@ -1,0 +1,16 @@
+{
+  "client_id": "https://natandrei36-hue.github.io/filmcraft-artlist-client/artlist-client.json",
+  "client_name": "FilmCraft Studio",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1:4179/api/artlist/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
